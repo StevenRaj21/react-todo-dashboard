@@ -1,0 +1,10 @@
+.default-button {
+  padding: 12px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease; /* duration timing-function */
+}
+
+
+
